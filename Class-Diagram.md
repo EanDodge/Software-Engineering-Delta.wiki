@@ -1,5 +1,5 @@
 #Class Diagram
-`mermaid`
+```mermaid
 classDiagram
     class Player {
         +x: int
